@@ -45,6 +45,16 @@ bundle install
 npm ci
 ```
 
+If the host has no Ruby installation, install the build toolchain entirely inside
+the repository instead (the ignored `.tools/` directory is used; the user home is
+not modified):
+
+```bash
+npm run bootstrap:local
+npm run build:local
+npm run preview:local
+```
+
 ## Build, validation, preview, and deployment
 
 ```bash

@@ -13,6 +13,9 @@ npm run build
 npm run preview
 ```
 
+On a host without Ruby/Bundler, follow the repository-local setup in
+[README.md](README.md#prerequisites).
+
 Preview serves the clean `dist/` publication through local Wrangler. Do not serve
 or deploy the repository root.
 

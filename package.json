@@ -3,11 +3,14 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "bootstrap:local": "./scripts/bootstrap-local-ruby.sh",
     "build": "npm run build:site && npm run validate",
+    "build:local": "./scripts/with-local-ruby.sh npm run build",
     "build:site": "./scripts/build-site.sh",
     "validate": "node ./scripts/check-dist.mjs dist",
     "check:dist": "npm run validate",
     "preview": "wrangler pages dev dist",
+    "preview:local": "./scripts/with-local-ruby.sh npm run preview",
     "deploy": "./scripts/with-cloudflare-env.sh pages deploy dist --project-name=marianneschuppe --branch=master"
   },
   "devDependencies": {

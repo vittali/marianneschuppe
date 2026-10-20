@@ -78,4 +78,8 @@ icon:file[link=pdf/sd.pdf,label="Neue Zeitschrift für Musik März 2017"] Marian
 .Portrait von Thomas Meyer
 https://jazznmore.ch/archiv/[Jazzn'more, Ausgabe 05-2023, Seite 54]
 
+image::roma-1999-cecile-hummel.jpg[Marianne Schuppe in Rome, 1999, width=60%, link=images/roma-1999-cecile-hummel.jpg]
+
+© Cecile Hummel, 1999
+
 link:/../index.html[icon:home[]]

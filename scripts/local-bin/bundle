@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+: "${LOCAL_RUBY_ROOT:?Run this command through scripts/with-local-ruby.sh}"
+: "${GEM_HOME:?Run this command through scripts/with-local-ruby.sh}"
+
+exec "$LOCAL_RUBY_ROOT/bin/ruby" "$GEM_HOME/bin/bundle" "$@"

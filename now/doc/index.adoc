@@ -16,9 +16,48 @@
 
 link:/../index.html[icon:home[]]
 
+== 2027
+
+[%hardbreaks]
+.premiere of a new piece based on little luggage
+Elisabeth Smalt, viola + voice
+Reinier van Houdt, piano
+Marianne Schuppe, composition, voice, lute, bows
+Feb 6, 2027
+https://echonance.org/[echonance festival]
+Orgelpark Amsterdam
+
+[%hardbreaks]
+.premiere voir le vent
+January 23, 2027
+Juliet Fraser, voice
+Marianne Schuppe, voice
+Clara Levy, violin
+Denis Schuler, composition
+Temple de St. Gervais, Genève
+
+[%hardbreaks]
+.residency little luggage
+Jan 7-8, 2027
+Elisabeth Smalt, viola + voice
+Reinier van Houdt, piano
+Marianne Schuppe, composition and voice
+Orgelpark Amsterdam
+
+== 2026
+
+[%hardbreaks]
+.residency voir le vent
+Dec 9-12, 2026
+Juliet Fraser, voice
+Marianne Schuppe, voice
+Clara Levy, violin
+Denis Schuler, composition
+La Becque, La Tour de Peilz
+
 [%hardbreaks]
 .little luggage residency
-august 24/25
+August 24/25
 Elisabeth Smalt, viola
 Reinier van Houdt, keyboard instruments
 Marianne Schuppe, voice, composition
@@ -26,7 +65,8 @@ NL - Orgelpark Amsterdam
 
 [%hardbreaks]
 .little luggage
-august 18-22
+August 18-22
+various performers
 Klangraum Düsseldorf
 Himmelgeisterstr. 107g
 40225 Düsseldorf

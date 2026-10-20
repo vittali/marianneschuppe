@@ -15,6 +15,8 @@ repository configuration. Use [MANUAL.md](MANUAL.md) for content-editing steps.
   assets, and quiet literary design.
 - Use Node 24 from `.node-version`, Ruby from `.ruby-version`, locked Bundler
   dependencies, `npm ci`, and project-local Wrangler only.
+- If Ruby/Bundler is unavailable, use the repository-local setup documented in
+  [README.md](README.md#prerequisites).
 - Never commit `.env.cloudflare` or any credential value. GitHub Actions uses
   `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets.
 - Keep deployable files below 25 MiB. Existing oversized audio was split at MP3

@@ -54,6 +54,7 @@ done
 # These pages intentionally reuse assets from their legacy source sections.
 cp -R extend/doc/images/. "$stage_dir/works/images/"
 cp -R extend/doc/pdf/. "$stage_dir/works/pdf/"
+cp -R bridge/doc/images/. "$stage_dir/works/images/"
 cp -R bridge/doc/pdf/. "$stage_dir/works/pdf/"
 
 # Validate staging before replacing the last known-good publish directory.
