@@ -14,7 +14,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]]
+link:/[icon:home[]]
 
 
 _Colline sur livre_ is an ongoing work on the threshold between music and language, unfolding from the
@@ -413,4 +413,4 @@ a window here into this ongoing process.
 .2.3.2022 (please adjust volume before listening)
 audio::2-3-22.mp3[]
 
-link:/../index.html[icon:home[]]
+link:/[icon:home[]]

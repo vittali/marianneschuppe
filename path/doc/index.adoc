@@ -14,7 +14,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]]
+link:/[icon:home[]]
 
 image::erni-2-as.jpg[width=60%,link=images/erni-2-as.jpg]
 
@@ -82,4 +82,4 @@ image::roma-1999-cecile-hummel.jpg[Marianne Schuppe in Rome, 1999, width=60%, li
 
 © Cecile Hummel, 1999
 
-link:/../index.html[icon:home[]]
+link:/[icon:home[]]

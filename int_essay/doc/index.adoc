@@ -14,7 +14,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]]
+link:/[icon:home[]]
 
 == essays
 
@@ -106,4 +106,4 @@ Schweizer Radio DRS 2, Corinne Holtz im Gespräch mit Fred van der Kooij und Mar
 
 
 © Copyright 1985-2025 by Marianne Schuppe.  All Rights Reserved. +
-link:/../index.html[icon:home[]]
+link:/[icon:home[]]

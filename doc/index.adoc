@@ -33,13 +33,13 @@ body {
 
 My interest in voice draws me toward the space between music and language.
 An area where the grain of words merges with the fluidity of sound. +
-This oscillation has guided my work since the eighties, when I began singing the music of link:/recording/index.html#scelsi[Giacinto Scelsi] and link:/recording/index.html#feldman[Morton Feldman].
+This oscillation has guided my work since the eighties, when I began singing the music of link:/recording/#scelsi[Giacinto Scelsi] and link:/recording/#feldman[Morton Feldman].
 I have pursued it through various forms and collaborations:
-link:/recording/index.html#selbdritt[improvisation], interpretation,
-                                                         reweighing the traditional ingredients of link:/recording/index.html#nosongs[song], developing
-                                                         projects with and link:/works/index.html#summe[for voices], link:/mentor/index.html#summe[teaching] and writing.
-In recent years, I have turned more specifically to the borderlands where music passes into link:/now/index.html#buch[poetry].
-In this vein,  link:/csl/index.html[colline sur livre]  has been an ongoing work since 2022.
+link:/recording/#selbdritt[improvisation], interpretation,
+                                                         reweighing the traditional ingredients of link:/recording/#nosongs[song], developing
+                                                         projects with and link:/works/#summe[for voices], link:/mentor/#summe[teaching] and writing.
+In recent years, I have turned more specifically to the borderlands where music passes into link:/now/#buch[poetry].
+In this vein,  link:/csl/[colline sur livre]  has been an ongoing work since 2022.
 
 
 
@@ -47,11 +47,11 @@ In this vein,  link:/csl/index.html[colline sur livre]  has been an ongoing work
 [.axis-row,cols="<a,<a,<a", frame=none, grid=none]
 |===
 
-| [.axis]#link:/bridge/index.html[Bridging]# +
+| [.axis]#link:/bridge/[Bridging]# +
 words and music
-| [.axis]#link:/extend/index.html[Extending]# +
+| [.axis]#link:/extend/[Extending]# +
 the idea of concert
-| [.axis]#link:/mentor/index.html[Sharing]# +
+| [.axis]#link:/mentor/[Sharing]# +
 experiences in mentoring
 |===
 
@@ -59,13 +59,13 @@ experiences in mentoring
 [cols="3,>1", frame=none, grid=none]
 |===
 
-| | link:/now/index.html[Now & Then]
-| | link:/path/index.html[Path]
-| | link:/recording/index.html[Recordings]
-| march 2026: CD https://www.elsewheremusic.net/store/p152/Two_Paths.html[_Two Paths_] elsewhere 038| link:/int_essay/index.html[Conversations]
-|Éliane Radigue, Deborah Walker, Marianne Schuppe   | link:/works/index.html[Works]
-|  | link:/review/index.html[Reviews]
-| | link:/contact/index.html[Contact]
+| | link:/now/[Now & Then]
+| | link:/path/[Path]
+| | link:/recording/[Recordings]
+| march 2026: CD https://www.elsewheremusic.net/store/p152/Two_Paths.html[_Two Paths_] elsewhere 038| link:/int_essay/[Conversations]
+|Éliane Radigue, Deborah Walker, Marianne Schuppe   | link:/works/[Works]
+|  | link:/review/[Reviews]
+| | link:/contact/[Contact]
 |===
 
 {nbsp} +

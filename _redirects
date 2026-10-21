@@ -1,0 +1,3 @@
+# Cloudflare Pages redirects for retired URLs.
+/works/bridging.html /works/passing-through-words 301
+/works/bridging /works/passing-through-words 301

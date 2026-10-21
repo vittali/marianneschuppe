@@ -14,7 +14,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 
 
 Most of my work is with and for voices. Voices from different backgrounds, each carrying its own history
 of speaking, singing, listening, and being heard. I am drawn to the traces that experience leaves in every
@@ -29,12 +29,12 @@ listening changes what a voice becomes.
 
 [.works-links]
 --
-link:/works/composer-performer.html[composer-performer] +
-link:/works/composing-for-voices.html[composing for voices] +
-link:/works/collective-and-interdisciplinary-work.html[collective and interdisciplinary works]
+link:/works/composer-performer[composer-performer] +
+link:/works/composing-for-voices[composing for voices] +
+link:/works/collective-and-interdisciplinary-work[collective and interdisciplinary works]
 
-link:/works/passing-through-words.html[passing through words] +
-link:/works/extending.html[ways of gathering]
+link:/works/passing-through-words[passing through words] +
+link:/works/extending[ways of gathering]
 --
 
-link:/../index.html[icon:home[]]
+link:/[icon:home[]]

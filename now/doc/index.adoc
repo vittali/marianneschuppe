@@ -14,7 +14,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]]
+link:/[icon:home[]]
 
 == 2027
 
@@ -958,4 +958,4 @@ Kunsthaus Wiesbaden
 icon:file[link=pdf/arbeiten.pdf]
 Archiv ausgewählter Arbeiten 1986-2011 / selected works 1986 - 2011
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 

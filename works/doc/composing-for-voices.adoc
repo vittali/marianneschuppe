@@ -12,7 +12,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] | link:/works/index.html[works]
+link:/[icon:home[]] | link:/works/[works]
 
 .entrevoix
 [%hardbreaks]
@@ -89,4 +89,4 @@ _a sound-line through the night sustained in changing quartetts under a light bu
 [%hardbreaks]
 for 12 reading voices in different languages, Sudhaus, Werkraum Warteck Basel.
 
-link:/../index.html[icon:home[]] | link:/works/index.html[works]
+link:/[icon:home[]] | link:/works/[works]

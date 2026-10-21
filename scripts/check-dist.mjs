@@ -53,7 +53,14 @@ function validateUrl(sourceFile, url) {
     return;
   }
 
-  const target = path.join(root, browserPath);
+  // Cloudflare Pages redirects `.html` URLs to their extensionless form.
+  if (path.extname(sourceFile) === '.html' && browserPath.endsWith('.html')) {
+    failures.push(`${path.relative(root, sourceFile)}: link to redirecting .html URL: ${url}`);
+    return;
+  }
+
+  let target = path.join(root, browserPath);
+  if (!fs.existsSync(target) && fs.existsSync(`${target}.html`)) target = `${target}.html`;
   const checkKey = `${sourceFile}\0${target}`;
   if (checkedTargets.has(checkKey)) return;
   checkedTargets.add(checkKey);

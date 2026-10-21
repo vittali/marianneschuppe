@@ -14,7 +14,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 
 
 [Abstract]
 My interest in voice draws me into the area between music and language. An area which I see as the coast between words and music, where the grain of language and the fluidity of sound converge. I have wandered in this area since the late '80s and my interest has been:
@@ -75,7 +75,7 @@ image::little-luggage.jpg[Little luggage publication, width=50%]
 
 === colline sur livre (2022- )
 
-link:/../csl/index.html[_Colline sur livre_] is an ongoing work to observe and suss the intersections, overlays and dimensions between words and music on the
+link:/csl/[_Colline sur livre_] is an ongoing work to observe and suss the intersections, overlays and dimensions between words and music on the
 basis of the growing text-corpus _colline sur livre_. 
 This process is facilitated by a lute and cableless mini-set of electronics, a device that I call e-pont, because it serves as a bridge between words and music.
 
@@ -357,9 +357,9 @@ aus einer anderen Quelle, aus einer anderen Schicht zu stammen. Ich lernte, dass
 englische Wörter viel leichter über die Lippen kamen als deutsche. Und dass die Bedeutung nach dem
 Klang kam.
 
-link:/recording/index.html#nosongs[nosongs] +
+link:/recording/#nosongs[nosongs] +
 https://www.wandelweiser.de/_e-w-records/_ewr-catalogue/ewr1802.html[edition wandelweiser (2018)] +
-link:/recording/index.html#slowsongs[slow songs] +
+link:/recording/#slowsongs[slow songs] +
 http://www.wandelweiser.de/_e-w-records/_ewr-catalogue/ewr1509.html[edition wandelweiser (2016)]
 
 === der blumen (2017)
@@ -451,7 +451,7 @@ zu hören, gelesen vom Schauspieler Wolfram Berger aus Wien. +
 
 
 [%hardbreaks]
-link:/recording/index.html#hexperiment[recording]
+link:/recording/#hexperiment[recording]
 https://www.hexperimente.ch/hexperiment-1[hexperimente]
 icon:file[link=../int_essay/pdf/Wildnis.pdf] Interview
 
@@ -605,7 +605,7 @@ umgekehrt. +
 https://soundcloud.com/marianne-schuppe/erixmatt?si=20a3190356ad415584c4a65d40ded4e3&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing[soundcloud] +
 https://soundcloud.com/marianne-schuppe/ici-trio-selbdritt-2003?si=538213501f9b41faa27f3713608554df&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing[soundcloud] +
 
-link:/recording/index.html#selbdritt[recording] 
+link:/recording/#selbdritt[recording] 
 
 
 
@@ -646,7 +646,7 @@ langen Textband, das den Akt des Gehens und Denkens umkreist.
 
 [%hardbreaks]
 https://soundcloud.com/marianne-schuppe/wandern-extract?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing&si=caca69ee8e644bc0b35e4f3196de493a[soundcloud]
-link:/recording/index.html#wandern[wandern CD]
+link:/recording/#wandern[wandern CD]
 
 
 

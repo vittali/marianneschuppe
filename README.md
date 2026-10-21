@@ -112,6 +112,10 @@ sections are `bridge`, `contact`, `csl`, `extend`, `int_essay`, `mentor`, `now`,
 - Root deployable assets currently include `current-theme/`, `images/`,
   `inkscape/`, and `pdf/`.
 - Keep individual deployable files below 25 MiB.
+- Link internal pages by their clean URLs (`/now/`, `/works/extending`), not
+  `.html` paths: Cloudflare Pages redirects those, and validation rejects them.
+- The build writes `sitemap.xml`, `robots.txt`, and per-page canonical links.
+  When renaming a page, add a 301 for its old URL to root `_redirects`.
 
 Four lossless, MP3-frame-boundary splits replaced oversized source files:
 

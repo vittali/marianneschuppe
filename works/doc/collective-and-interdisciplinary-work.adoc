@@ -12,7 +12,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] | link:/works/index.html[works]
+link:/[icon:home[]] | link:/works/[works]
 
 .Aus dem Zeltbuch (2023)
 [%hardbreaks]
@@ -90,4 +90,4 @@ chamberopera with Dorothea Schürch (voice), Thomas Eiffler (video), Christoph S
 Werkraum Schlotterbeck
 Mediathek FHNW
 
-link:/../index.html[icon:home[]] | link:/works/index.html[works]
+link:/[icon:home[]] | link:/works/[works]

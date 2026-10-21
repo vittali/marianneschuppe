@@ -15,7 +15,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 
 
 
 [[contact]]

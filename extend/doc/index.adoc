@@ -14,7 +14,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 
 
 
 Music began in homes, fields, courts, churches and allowed ways of gathering. Events and moments of

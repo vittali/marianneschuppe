@@ -12,7 +12,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] | link:/works/index.html[works]
+link:/[icon:home[]] | link:/works/[works]
 
 .colline sur livre (2022-)
 Marianne Schuppe, voice, lute, e-ponts
@@ -97,4 +97,4 @@ _Simultaneity of speaking and singing comes about by accident_
 [%hardbreaks]
 Kunsthaus Aarau
 
-link:/../index.html[icon:home[]] | link:/works/index.html[works]
+link:/[icon:home[]] | link:/works/[works]

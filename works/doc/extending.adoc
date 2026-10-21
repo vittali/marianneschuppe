@@ -12,8 +12,8 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] | link:/works/index.html[works]
+link:/[icon:home[]] | link:/works/[works]
 
 include::../../extend/doc/index.adoc[lines=18..416,leveloffset=+1]
 
-link:/../index.html[icon:home[]] | link:/works/index.html[works]
+link:/[icon:home[]] | link:/works/[works]

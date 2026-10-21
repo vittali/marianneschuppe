@@ -14,7 +14,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 
 
 
 == nosongs
@@ -253,4 +253,4 @@ Marianne Schuppe brilliert mit einem virtuosen Instrumentalgesang, der auf eine 
 .Der Bund, 21.Januar 1990
 Da Marianne Schuppe vom ersten bis zum letzten Ton ihres Programms ohne jegliche Begleitung singt, kommt ihr beachtliches stimmliches können voll zur Geltung.Die dargebotenen Entwicklungen einzelner Töne, verbunden mit Intervallen und der Artikulation verschiedener Vokale und Konsonanten, entfalten sich in den besonderen akustischen Gegebenheiten des Gewölbes zu immer neuen Klängen voller Klarheit und Kraft.
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 

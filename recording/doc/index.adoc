@@ -14,7 +14,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 
 
 == solo
 
@@ -34,7 +34,7 @@ link:/../index.html[icon:home[]]
 * Anzahl Disks/Tonträger: 1
 * label : https://www.wandelweiser.de/_e-w-records/_ewr-catalogue/ewr1802.html[edition wandelweiser (2018)]
 * icon:file[link=pdf/text nosongs.pdf] lyrics
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:ewr1802.jpg[link=https://www.wandelweiser.de/_e-w-records/_ewr-catalogue/ewr1802.html]
 
 [[slowsongs]]
@@ -46,7 +46,7 @@ link:/../index.html[icon:home[]]
 * label : http://www.wandelweiser.de/_e-w-records/_ewr-catalogue/ewr1509.html[edition wandelweiser (2016)]
 * nominated for Preis der Deutschen Schallplattenkritik 2016
 * icon:file[link=pdf/text slow songs.pdf] lyrics
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:ewr1509.jpg[link=http://www.wandelweiser.de/_e-w-records/_ewr-catalogue/ewr1509.html]
 
 [[feldman]]
@@ -58,7 +58,7 @@ link:/../index.html[icon:home[]]
 * Label: Col Legno
 * Dauer: 50'
 * icon:file[link=pdf/booklet three voices.pdf] booklet (extract) by Thomas Meyer
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:feldmanCD.jpg[link=images/feldmanCD.jpg]
 
 [[scelsi]]
@@ -71,7 +71,7 @@ link:/../index.html[icon:home[]]
 * Dauer: 51'
 * Hô - Taiagarù - Sauh I-IV: The Art of Song of Giacinto Scelsi (1905-1988)
 * icon:file[link=pdf/booklet scelsi.pdf] booklet (extract) by Michael Kunkel
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:scelsiCD.jpg[link=images/scelsiCD.jpg]
 
 [[hexperiment]]
@@ -104,7 +104,7 @@ link:/../index.html[icon:home[]]
 * Label: stv/asm experimentell
 * Dauer: 52'
 * icon:file[link=pdf/booklet selbdritt.pdf] booklet (extract) by Edu Haubensak
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:selbdrittCD.jpg[link=images/selbdrittCD.jpg]
 
 [[wandern]]
@@ -123,7 +123,7 @@ link:/../index.html[icon:home[]]
 * Anzahl Disks/Tonträger: 1
 * Label: hybid
 * Dauer: 59'14"
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:mundraubCD.jpg[link=images/mundraubCD.jpg]
 
 == Ensemble
@@ -141,7 +141,7 @@ link:/../index.html[icon:home[]]
 * Audio Cd (2014)
 * Dauer : 56:19
 * Label : telos
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:rito.jpg[link=images/rito.jpg]
 
 .Kärpf
@@ -151,7 +151,7 @@ link:/../index.html[icon:home[]]
 * Anzahl Disks/Tonträger: 1
 * Dauer : 58:28
 * Label: handaxe
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:handaxe.jpg[link=images/handaxe.jpg]
 
 
@@ -160,7 +160,7 @@ link:/../index.html[icon:home[]]
 * Marianne Schuppe, Stimme, Joachim Zoepf, Sopransaxophon, Bassklarinette, Margrit Trescher, Querflöte, Dirk Marwedel, Erweitertes Saxophon, Hans Tammen, Gitarre, Elektronik, Ulrich Böttcher, Elektronik, Ulrich Phillipp, Kontrabass, Georg Wolf, Kontrabass, Michael Vorfeld, Perkussion, Wolfgang Schliemann, Perkussion
 * Audio CD (2006), Anzahl Disks/Tonträger: 1
 * Label: NURNICHTNUR, Dauer: 66'19"
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:incqCD.jpg[link=images/incqCD.jpg]
 
 .Markus Eichenberger's Domino concept for Orchestra
@@ -168,7 +168,7 @@ link:/../index.html[icon:home[]]
 * Marianne Schuppe, voice, Dorothea Schürch, voice, Carlos Baumann, trumpet, Paul Hubweber, trombone, Carl Ludwig Hübsch, tuba, Markus Eichenberger, clarinets, Dirk Marwdel, extended saxophones, Helmut Bieler-Wendt, violin, Charlotte Hug, viola, Peter K Frey, double bass, Daniel Studer, double bass, Frank Rühl, electric guitar, Ivano Torre, percussion
 * Audio CD (2003), Anzahl Disks/Tonträger: 1
 * Label: emanem, Dauer: 59'03"
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:dominoCD.jpg[link=images/dominoCD.jpg]
 
 == interdisciplinary works
@@ -199,7 +199,7 @@ link:/../index.html[icon:home[]]
 * Hardcover, 53 Seiten mit Tonträger Audio CD (2002)
 * Anzahl Disks/Tonträger: 2
 * Dauer: CD1 54'16" , CD2 51'32"
-* link:/../index.html#contact[order via email]
+* link:/#contact[order via email]
 * image:kyrg.jpg[link=images/kyrg.jpg]
 
 .Jakobs Stimme
@@ -249,4 +249,4 @@ https://soundcloud.com/marianne-schuppe[Marianne Schuppe on soundcloud]
 * http://www.ccma.cat/catradio/alacarta/espais-oberts/marianne-schuppe/audio/926842/[Portrait on Espais oberts Catalunya Radio June 28, 2016]
 
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 

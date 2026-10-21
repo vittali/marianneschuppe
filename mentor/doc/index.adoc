@@ -14,7 +14,7 @@
 :stylesheet: theme.css
 :stylesdir: /current-theme
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 
 
 <<de>> 
 
@@ -65,7 +65,7 @@ If you wish to come in an ensemble working on a piece, we will work out an arran
 
 Financial terms to be discussed on a case by case basis.
 
-If you are interested please link:/../index.html#contact[write] me.
+If you are interested please link:/#contact[write] me.
 If you need a place to stay in Basel I can help finding accomodation.
 
 {nbsp} +
@@ -119,4 +119,4 @@ Die finanziellen Bedingungen werden von Fall zu Fall besprochen.
 Wenn du interessiert bist, schreibe mir. Falls du eine Unterkunft in Basel benötigst, kann ich dir bei der
 Suche helfen.
 
-link:/../index.html[icon:home[]] 
+link:/[icon:home[]] 
