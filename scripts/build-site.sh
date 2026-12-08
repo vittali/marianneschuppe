@@ -60,6 +60,7 @@ cp -R extend/doc/pdf/. "$stage_dir/works/pdf/"
 cp -R bridge/doc/images/. "$stage_dir/works/images/"
 cp -R bridge/doc/pdf/. "$stage_dir/works/pdf/"
 
+node scripts/consolidate-pdfs.mjs "$stage_dir"
 node scripts/write-sitemap.mjs "$stage_dir" "$site_url"
 
 # Validate staging before replacing the last known-good publish directory.

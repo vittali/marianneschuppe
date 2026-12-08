@@ -80,6 +80,31 @@ The production build:
 contains Asciidoctor sources, scripts, Git metadata, credentials, and development
 files. Cloudflare's per-file limit is enforced locally at 25 MiB.
 
+## Indexing audit
+
+Run the public-site audit with Python 3 (no dependencies):
+
+```bash
+python3 scripts/audit-indexing.py
+python3 scripts/audit-indexing.py --urls /path/to/Chart.csv --json /tmp/indexing-report.json
+python3 scripts/audit-indexing.py --urls /path/to/Coverage-Drilldown.zip
+```
+
+The script discovers sitemap pages and checks HTTP status, redirect destinations,
+canonical tags, HTML/header noindex directives, and Googlebot robots.txt rules.
+`--urls` accepts a Search Console detail ZIP, CSV with a `URL` column, or a file
+with one URL per line; repeat it for
+multiple exports. Use `--site` to audit another deployment. Exit codes are 0 for
+no findings, 1 for findings requiring review, and 2 if discovery fails.
+
+Redirected legacy URLs are often expected exclusions: review their destinations.
+This audit cannot determine Google's index status
+or explain Google's chosen canonical; inspect affected URLs in Search Console.
+
+The build consolidates five byte-identical section PDF copies at the existing
+root `/pdf/` URLs and generates permanent redirects for their old addresses.
+Source copies are retained; the build rejects consolidation if their bytes differ.
+
 ## Automated deployment
 
 `.github/workflows/deploy.yml` runs on every push to `master` and by manual

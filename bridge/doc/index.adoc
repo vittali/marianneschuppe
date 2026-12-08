@@ -508,7 +508,7 @@ Gemeinsam entwickelten wir das Projekt _Hochland Übersetzungen_. Ich schrieb fr
 Später erweiterten wir das Programm und die Besetzung um den Perkussionisten Balts Nill sowie um ein Solostück, das Sarah Giger für sich selbst komponierte. +
 
 
-icon:file[link=pdf/arbeitsweise.pdf] Programmnotiz zu _Hochland- Übersetzungen_, Hans-Jürg Meier, Sarah Giger, Balts Nill, Marianne Schuppe.
+icon:file[link=/pdf/arbeitsweise.pdf] Programmnotiz zu _Hochland- Übersetzungen_, Hans-Jürg Meier, Sarah Giger, Balts Nill, Marianne Schuppe.
 
 === temps (1999)
 [%hardbreaks]

@@ -45,7 +45,7 @@ link:/[icon:home[]]
 * Anzahl Disks/Tonträger: 1
 * label : http://www.wandelweiser.de/_e-w-records/_ewr-catalogue/ewr1509.html[edition wandelweiser (2016)]
 * nominated for Preis der Deutschen Schallplattenkritik 2016
-* icon:file[link=pdf/text slow songs.pdf] lyrics
+* icon:file[link=/pdf/text%20slow%20songs.pdf] lyrics
 * link:/#contact[order via email]
 * image:ewr1509.jpg[link=http://www.wandelweiser.de/_e-w-records/_ewr-catalogue/ewr1509.html]
 

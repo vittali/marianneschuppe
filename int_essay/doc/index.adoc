@@ -50,10 +50,10 @@ Potentiale des Vergessens
 Hrsg.von André Blum, Theresa Georgen, Wolfgang Knapp, Veronika Sellier, Königshausen und Neumann, Würzburg 2012
 
 .Die doppelte Stelle, Singen und Sprechen in der Musik G. Scelsis
-icon:file[link=pdf/Doppelte Stelle.pdf] _Verkörperungen_, Max-Planck-Institut für Wissenschaftsgeschichte, preprint 416, André Blum et al. [Hrsg.], 2011 und im Akademie Verlag, Berlin 2012
+icon:file[link=/pdf/Doppelte%20Stelle.pdf] _Verkörperungen_, Max-Planck-Institut für Wissenschaftsgeschichte, preprint 416, André Blum et al. [Hrsg.], 2011 und im Akademie Verlag, Berlin 2012
 
 .Übersetzen als Arbeitsweise
-icon:file[link=pdf/arbeitsweise.pdf] Programmnotiz zu _Hochland- Übersetzungen_, Hans-Jürg Meier, Sarah Giger, Balts Nill, Marianne Schuppe
+icon:file[link=/pdf/arbeitsweise.pdf] Programmnotiz zu _Hochland- Übersetzungen_, Hans-Jürg Meier, Sarah Giger, Balts Nill, Marianne Schuppe
 
 .Der Wohnwagen, Die Vorbereitung der Musik
 icon:file[link=pdf/Dieter-Nanz-Aspekte-der-freien-Improvisation.pdf] _Aspekte der freien Improvisation_ in der Musik, Hrsg. Dieter Nanz, Wolke Verlag, 2011
