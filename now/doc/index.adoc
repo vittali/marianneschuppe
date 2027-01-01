@@ -28,6 +28,10 @@ https://echonance.org/[echonance festival]
 Orgelpark Amsterdam
 
 [%hardbreaks]
+.lecture at the Royal Conservatoire of The Hague
+February 4, 2027, Den Haag
+
+[%hardbreaks]
 .premiere voir le vent
 January 23, 2027
 Juliet Fraser, voice
@@ -54,10 +58,6 @@ Marianne Schuppe, voice
 Clara Levy, violin
 Denis Schuler, composition
 La Becque, La Tour de Peilz
-
-[%hardbreaks]
-.lecture at the Royal Conservatoire of The Hague
-December 4, Den Haag
 
 [%hardbreaks]
 .little luggage residency

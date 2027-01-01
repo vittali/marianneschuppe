@@ -6,8 +6,9 @@ ruby_version="3.3.12"
 ruby_root="$repo_root/.tools/ruby-$ruby_version"
 gem_root="$repo_root/.tools/gems"
 cache_dir="$repo_root/.tools/cache"
-ruby_archive="$cache_dir/ruby-$ruby_version-ubuntu-24.04-x64.tar.gz"
-ruby_url="https://github.com/ruby/ruby-builder/releases/download/ruby-$ruby_version/ruby-$ruby_version-ubuntu-24.04-x64.tar.gz"
+# The Ubuntu 22.04 build supports hosts with glibc 2.35 and newer.
+ruby_archive="$cache_dir/ruby-$ruby_version-ubuntu-22.04-x64.tar.gz"
+ruby_url="https://github.com/ruby/ruby-builder/releases/download/ruby-$ruby_version/$(basename "$ruby_archive")"
 
 mkdir -p "$cache_dir"
 
